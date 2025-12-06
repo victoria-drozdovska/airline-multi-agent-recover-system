@@ -1,0 +1,524 @@
+{
+  "aircraft": [
+    {
+      "aircraft_id": "NWI-AC001",
+      "registration": "N52445A",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 36329
+    },
+    {
+      "aircraft_id": "NWI-AC002",
+      "registration": "N16328A",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 18084
+    },
+    {
+      "aircraft_id": "NWI-AC003",
+      "registration": "N57931C",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 44809
+    },
+    {
+      "aircraft_id": "NWI-AC004",
+      "registration": "N76510A",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 17816
+    },
+    {
+      "aircraft_id": "NWI-AC005",
+      "registration": "N66838B",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 22886
+    },
+    {
+      "aircraft_id": "NWI-AC006",
+      "registration": "N21889C",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 16936
+    },
+    {
+      "aircraft_id": "NWI-AC007",
+      "registration": "N84115A",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 35664
+    },
+    {
+      "aircraft_id": "NWI-AC008",
+      "registration": "N92238C",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 33910
+    },
+    {
+      "aircraft_id": "NWI-AC009",
+      "registration": "N86748B",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 22244
+    },
+    {
+      "aircraft_id": "NWI-AC010",
+      "registration": "N16105C",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 24489
+    },
+    {
+      "aircraft_id": "NWI-AC011",
+      "registration": "N64937A",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 18859
+    },
+    {
+      "aircraft_id": "NWI-AC012",
+      "registration": "N84830B",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 41742
+    },
+    {
+      "aircraft_id": "NWI-AC013",
+      "registration": "N99391A",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 34057
+    },
+    {
+      "aircraft_id": "NWI-AC014",
+      "registration": "N84868C",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 27202
+    },
+    {
+      "aircraft_id": "NWI-AC015",
+      "registration": "N22770C",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 33493
+    },
+    {
+      "aircraft_id": "NWI-AC016",
+      "registration": "N17812C",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 31266
+    },
+    {
+      "aircraft_id": "NWI-AC017",
+      "registration": "N99181C",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 40468
+    },
+    {
+      "aircraft_id": "NWI-AC018",
+      "registration": "N51175B",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 29849
+    },
+    {
+      "aircraft_id": "NWI-AC019",
+      "registration": "N57393B",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 41030
+    },
+    {
+      "aircraft_id": "NWI-AC020",
+      "registration": "N33562C",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 17682
+    },
+    {
+      "aircraft_id": "NWI-AC021",
+      "registration": "N85290B",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 31223
+    },
+    {
+      "aircraft_id": "NWI-AC022",
+      "registration": "N55020C",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 24435
+    },
+    {
+      "aircraft_id": "NWI-AC023",
+      "registration": "N89817A",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 31775
+    },
+    {
+      "aircraft_id": "NWI-AC024",
+      "registration": "N64804A",
+      "aircraft_type": "A321",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 19980
+    },
+    {
+      "aircraft_id": "NWI-AC025",
+      "registration": "N74089B",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 36896
+    },
+    {
+      "aircraft_id": "NWI-MX001",
+      "registration": "M20173Y",
+      "aircraft_type": "A321",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 52783
+    },
+    {
+      "aircraft_id": "NWI-MX002",
+      "registration": "M55898Y",
+      "aircraft_type": "A350",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 56112
+    },
+    {
+      "aircraft_id": "NWI-MX003",
+      "registration": "M69795X",
+      "aircraft_type": "A320",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 38845
+    },
+    {
+      "aircraft_id": "NWI-MX004",
+      "registration": "M72141X",
+      "aircraft_type": "A320",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 53958
+    },
+    {
+      "aircraft_id": "NWI-MX005",
+      "registration": "M50580Y",
+      "aircraft_type": "A321",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 53482
+    },
+    {
+      "aircraft_id": "NWI-MX006",
+      "registration": "M60566Y",
+      "aircraft_type": "A320",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 45128
+    },
+    {
+      "aircraft_id": "NWI-MX007",
+      "registration": "M56591X",
+      "aircraft_type": "A350",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 33836
+    },
+    {
+      "aircraft_id": "NWI-MX008",
+      "registration": "M74709X",
+      "aircraft_type": "B738",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 55173
+    },
+    {
+      "aircraft_id": "NWI-MX009",
+      "registration": "M47674X",
+      "aircraft_type": "B738",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 43038
+    },
+    {
+      "aircraft_id": "NWI-MX010",
+      "registration": "M61242Y",
+      "aircraft_type": "A320",
+      "status": "MAINTENANCE",
+      "current_location": "NWI",
+      "flight_hours_total": 35451
+    },
+    {
+      "aircraft_id": "NWI-ID001",
+      "registration": "I68875R",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 21104
+    },
+    {
+      "aircraft_id": "NWI-ID002",
+      "registration": "I27947R",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 21123
+    },
+    {
+      "aircraft_id": "NWI-ID003",
+      "registration": "I64433R",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 19561
+    },
+    {
+      "aircraft_id": "NWI-ID004",
+      "registration": "I29781Q",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 16957
+    },
+    {
+      "aircraft_id": "NWI-ID005",
+      "registration": "I40403Q",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 27891
+    },
+    {
+      "aircraft_id": "NWI-ID006",
+      "registration": "I87217Q",
+      "aircraft_type": "A321",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 21238
+    },
+    {
+      "aircraft_id": "NWI-ID007",
+      "registration": "I10536Q",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 29517
+    },
+    {
+      "aircraft_id": "NWI-ID008",
+      "registration": "I58398R",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 34626
+    },
+    {
+      "aircraft_id": "NWI-ID009",
+      "registration": "I77566Q",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 37558
+    },
+    {
+      "aircraft_id": "NWI-ID010",
+      "registration": "I99204R",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 25073
+    },
+    {
+      "aircraft_id": "NWI-ID011",
+      "registration": "I61658Q",
+      "aircraft_type": "B739",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 32784
+    },
+    {
+      "aircraft_id": "NWI-ID012",
+      "registration": "I62486Q",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 14206
+    },
+    {
+      "aircraft_id": "NWI-ID013",
+      "registration": "I37363R",
+      "aircraft_type": "B738",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 15602
+    },
+    {
+      "aircraft_id": "NWI-ID014",
+      "registration": "I54571Q",
+      "aircraft_type": "A320",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 12007
+    },
+    {
+      "aircraft_id": "NWI-ID015",
+      "registration": "I84289Q",
+      "aircraft_type": "A350",
+      "status": "OPERATIONAL",
+      "current_location": "NWI",
+      "flight_hours_total": 15324
+    },
+    {
+      "aircraft_id": "NWI-PC001",
+      "registration": "P57659L",
+      "aircraft_type": "A320",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 28628
+    },
+    {
+      "aircraft_id": "NWI-PC002",
+      "registration": "P90487M",
+      "aircraft_type": "B738",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 31531
+    },
+    {
+      "aircraft_id": "NWI-PC003",
+      "registration": "P55533M",
+      "aircraft_type": "B739",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 23050
+    },
+    {
+      "aircraft_id": "NWI-PC004",
+      "registration": "P25119M",
+      "aircraft_type": "B739",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 46483
+    },
+    {
+      "aircraft_id": "NWI-PC005",
+      "registration": "P73417M",
+      "aircraft_type": "A320",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 24444
+    },
+    {
+      "aircraft_id": "NWI-PC006",
+      "registration": "P23393M",
+      "aircraft_type": "A321",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 46366
+    },
+    {
+      "aircraft_id": "NWI-PC007",
+      "registration": "P31160L",
+      "aircraft_type": "B738",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 49619
+    },
+    {
+      "aircraft_id": "NWI-PC008",
+      "registration": "P57415L",
+      "aircraft_type": "A350",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 16772
+    },
+    {
+      "aircraft_id": "NWI-PC009",
+      "registration": "P79220M",
+      "aircraft_type": "A320",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 32112
+    },
+    {
+      "aircraft_id": "NWI-PC010",
+      "registration": "P77947M",
+      "aircraft_type": "B738",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 38310
+    },
+    {
+      "aircraft_id": "NWI-PC011",
+      "registration": "P39201M",
+      "aircraft_type": "B738",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 27789
+    },
+    {
+      "aircraft_id": "NWI-PC012",
+      "registration": "P41377M",
+      "aircraft_type": "B738",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 28101
+    },
+    {
+      "aircraft_id": "NWI-PC013",
+      "registration": "P77847M",
+      "aircraft_type": "A321",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 16899
+    },
+    {
+      "aircraft_id": "NWI-PC014",
+      "registration": "P13661M",
+      "aircraft_type": "B739",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 31985
+    },
+    {
+      "aircraft_id": "NWI-PC015",
+      "registration": "P35381M",
+      "aircraft_type": "B739",
+      "status": "PENDING_CHECK",
+      "current_location": "NWI",
+      "flight_hours_total": 37906
+    }
+  ]
+}

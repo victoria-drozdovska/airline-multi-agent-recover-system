@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Multi-Agent AI Recovery System{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/modern-theme.css">
+    <style>
+        /* Force modal visibility */
+        #authModal {
+            display: none !important;
+        }
+        #authModal.show-modal {
+            display: flex !important;
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100vw !important;
+            height: 100vh !important;
+            background: rgba(0,0,0,0.95) !important;
+            z-index: 999999 !important;
+            justify-content: center !important;
+            align-items: center !important;
+        }
+        /* Make modal content area dark for white text visibility */
+        .auth-modal-content {
+            background: #1f2937 !important;
+            border-radius: 12px !important;
+            padding: 2rem !important;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5) !important;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <!-- Modern Navigation -->
+    <nav class="navbar-modern">
+        <div class="container-modern">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+                <a class="navbar-brand" href="/" style="text-decoration: none;">
+                    <i class="fas fa-plane-departure" style="margin-right: 0.5rem;"></i>
+                    AI Recovery System
+                </a>
+                <div style="display: flex; gap: 0.5rem;">
+                    <a class="nav-link-modern" href="/">
+                        <i class="fas fa-home"></i> Dashboard
+                    </a>
+                    <a class="nav-link-modern" href="/results">
+                        <i class="fas fa-chart-line"></i> Analytics
+                    </a>
+                    <a class="nav-link-modern" href="/statistics">
+                        <i class="fas fa-chart-pie"></i> Stats
+                    </a>
+                    <a class="nav-link-modern" href="/database">
+                        <i class="fas fa-database"></i> Database
+                    </a>
+                    <div class="status-badge status-online" id="systemStatus" style="margin-left: 1rem;">
+                        <span>System Online</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container-modern" style="margin-top: 2rem;">
+        {% block content %}{% endblock %}
+    </div>
+
+    <!-- Toast Container for Notifications -->
+    <div id="toastContainer" style="position: fixed; top: 80px; right: 20px; z-index: 9999; min-width: 300px;"></div>
+
+    <!-- Authentication Modal -->
+    <div id="authModal" class="auth-modal" style="display: none;">
+        <div class="auth-modal-content">
+            <div class="auth-header">
+                <div style="text-align: center; margin-bottom: 1.5rem;">
+                    <div style="background: linear-gradient(135deg, #3b82f6, #1e40af); width: 80px; height: 80px; border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);">
+                        <i class="fas fa-shield-alt" style="font-size: 2rem; color: white;"></i>
+                    </div>
+                    <h2 style="margin: 0; color: #ffffff; font-weight: 700; font-size: 1.75rem;">
+                        Secure Access Required
+                    </h2>
+                    <p style="margin: 0.5rem 0 0; color: #d1d5db; font-size: 0.95rem;">
+                        Please authenticate to access the Multi-Agent AI Recovery System
+                    </p>
+                </div>
+            </div>
+            
+            <form id="loginForm" class="auth-form">
+                <div class="form-group" style="margin-bottom: 1.25rem;">
+                    <label for="username" class="form-label-auth" style="display: block; margin-bottom: 0.5rem; color: #ffffff !important; font-weight: 500; font-size: 0.875rem;">
+                        <i class="fas fa-user" style="margin-right: 0.5rem; color: #ffffff !important;"></i>Username
+                    </label>
+                    <input type="text" id="username" name="username" class="form-input-auth" required autocomplete="username" 
+                           style="width: 100%; padding: 0.75rem 1rem; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 1rem; transition: all 0.2s; background: white; color: #1f2937;"
+                           onfocus="this.style.borderColor='#3b82f6'; this.style.boxShadow='0 0 0 3px rgba(59, 130, 246, 0.1)'"
+                           onblur="this.style.borderColor='#e5e7eb'; this.style.boxShadow='none'">
+                </div>
+                
+                <div class="form-group" style="margin-bottom: 1.5rem;">
+                    <label for="password" class="form-label-auth" style="display: block; margin-bottom: 0.5rem; color: #ffffff !important; font-weight: 500; font-size: 0.875rem;">
+                        <i class="fas fa-lock" style="margin-right: 0.5rem; color: #ffffff !important;"></i>Password
+                    </label>
+                    <input type="password" id="password" name="password" class="form-input-auth" required autocomplete="current-password"
+                           style="width: 100%; padding: 0.75rem 1rem; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 1rem; transition: all 0.2s; background: white; color: #1f2937;"
+                           onfocus="this.style.borderColor='#3b82f6'; this.style.boxShadow='0 0 0 3px rgba(59, 130, 246, 0.1)'"
+                           onblur="this.style.borderColor='#e5e7eb'; this.style.boxShadow='none'">
+                </div>
+                
+                <div id="authError" class="auth-error" style="display: none; padding: 0.75rem; background: #fee2e2; border: 1px solid #fecaca; border-radius: 6px; color: #dc2626; font-size: 0.875rem; margin-bottom: 1rem;">
+                    <i class="fas fa-exclamation-triangle" style="margin-right: 0.5rem;"></i>
+                    <span id="authErrorText"></span>
+                </div>
+                
+                <button type="submit" class="auth-button" id="loginButton" 
+                        style="width: 100%; padding: 0.875rem 1.5rem; background: linear-gradient(135deg, #3b82f6, #1e40af); color: white; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: all 0.2s; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);"
+                        onmouseover="this.style.transform='translateY(-1px)'; this.style.boxShadow='0 6px 16px rgba(59, 130, 246, 0.4)'"
+                        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(59, 130, 246, 0.3)'">
+                    <i class="fas fa-sign-in-alt" style="margin-right: 0.5rem;"></i>
+                    Sign In Securely
+                </button>
+                
+                <div class="auth-footer" style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #4b5563; text-align: center;">
+                    <div style="background: #374151; padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+                        <p style="margin: 0; color: #ffffff; font-size: 0.875rem; font-weight: 500;">
+                            <i class="fas fa-key" style="margin-right: 0.5rem; color: #d1d5db;"></i>
+                            Demo Credentials
+                        </p>
+                        <p style="margin: 0.5rem 0 0; font-family: 'Courier New', monospace; color: #1f2937; font-size: 0.8rem; background: white; padding: 0.4rem 0.6rem; border-radius: 4px; border: 1px solid #d1d5db; line-height: 1.2; word-break: break-word; white-space: normal;">
+                            <span style="display:block; font-size:0.88rem; font-weight:600; color:#111827;">Username: <span style="font-weight:400;">admin</span></span>
+                            <span style="display:block; margin-top:0.25rem; font-size:0.88rem; font-weight:600; color:#111827;">Password: <span style="font-weight:400;">AirlineRecovery2025!</span></span>
+                        </p>
+                    </div>
+                    <p style="margin: 0; color: #d1d5db; font-size: 0.75rem;">
+                        <i class="fas fa-shield-alt" style="margin-right: 0.25rem;"></i>
+                        Secured with enterprise-grade encryption
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // WebSocket for real-time updates
+        const wsProtocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
+        let ws = null;
+        
+        function connectWebSocket() {
+            const wsUrl = `${wsProtocol}://${window.location.host}/ws`;
+            ws = new WebSocket(wsUrl);
+            
+            ws.onopen = function() {
+                console.log('WebSocket connected');
+                showToast('Connected to system', 'success');
+                updateSystemStatus('online');
+            };
+            
+            ws.onmessage = function(event) {
+                const data = JSON.parse(event.data);
+                handleWebSocketMessage(data);
+            };
+            
+            ws.onclose = function() {
+                console.log('WebSocket disconnected');
+                updateSystemStatus('offline');
+                setTimeout(connectWebSocket, 3000);
+            };
+            
+            ws.onerror = function(error) {
+                console.error('WebSocket error:', error);
+                updateSystemStatus('error');
+            };
+        }
+        
+        function handleWebSocketMessage(data) {
+            // Dispatch custom event for components to handle
+            window.dispatchEvent(new CustomEvent('ws-message', { detail: data }));
+            
+            // Handle specific message types
+            if (data.type === 'workflow_update') {
+                updateWorkflowStatus(data);
+            } else if (data.type === 'agent_status') {
+                updateAgentStatus(data);
+            } else if (data.type === 'metric_update') {
+                updateMetrics(data);
+            }
+        }
+        
+        function updateSystemStatus(status) {
+            const badge = document.getElementById('systemStatus');
+            if (!badge) return;
+            
+            badge.className = 'status-badge';
+            if (status === 'online') {
+                badge.classList.add('status-online');
+                badge.innerHTML = '<span>System Online</span>';
+            } else if (status === 'error') {
+                badge.classList.add('status-error');
+                badge.innerHTML = '<span>System Error</span>';
+            } else {
+                badge.classList.add('status-warning');
+                badge.innerHTML = '<span>Reconnecting...</span>';
+            }
+        }
+        
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = `toast-modern toast-${type}`;
+            toast.innerHTML = `
+                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}" 
+                       style="font-size: 1.25rem;"></i>
+                    <span>${message}</span>
+                </div>
+            `;
+            container.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.style.animation = 'slideIn 0.3s ease reverse';
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Authentication management
+        let currentUser = null;
+        
+        async function checkAuthStatus() {
+            try {
+                const response = await fetch('/api/auth/status', {
+                    credentials: 'include'
+                });
+                const data = await response.json();
+                
+                console.log('Auth status response:', data);
+                
+                if (data.authenticated) {
+                    currentUser = data.user;
+                    hideAuthModal();
+                    updateUserInterface();
+                    
+                    // Connect WebSocket if authenticated and not already connected
+                    if (typeof connectWebSocket === 'function' && (!ws || ws.readyState !== WebSocket.OPEN)) {
+                        connectWebSocket();
+                    }
+                    
+                    return true;
+                } else {
+                    console.log('User not authenticated, showing modal');
+                    currentUser = null;
+                    showAuthModal();
+                    return false;
+                }
+                
+            } catch (error) {
+                console.error('Auth status check failed:', error);
+                currentUser = null;
+                showAuthModal();
+                return false;
+            }
+        }
+        
+        function showAuthModal() {
+            console.log('Showing authentication modal');
+            const modal = document.getElementById('authModal');
+            if (modal) {
+                modal.style.display = 'flex';
+                modal.style.visibility = 'visible';
+                modal.style.opacity = '1';
+                modal.classList.add('show-modal');
+                document.body.style.overflow = 'hidden';
+                console.log('Auth modal is now visible');
+            } else {
+                console.error('Auth modal not found in DOM');
+            }
+        }
+        
+        function hideAuthModal() {
+            const modal = document.getElementById('authModal');
+            if (modal) {
+                // Remove all the forced visibility styles
+                modal.style.display = 'none';
+                modal.style.visibility = 'hidden';
+                modal.style.opacity = '0';
+                modal.classList.remove('show-modal');
+                document.body.style.overflow = 'auto';
+                console.log('✅ Auth modal hidden successfully');
+            }
+        }
+        
+        function updateUserInterface() {
+            if (currentUser) {
+                console.log('🔄 Updating UI for user:', currentUser.username);
+                
+                // Add user info to navigation
+                const systemStatus = document.getElementById('systemStatus');
+                if (systemStatus && systemStatus.parentNode) {
+                    // Remove existing user info if any
+                    let existingUserInfo = document.getElementById('userInfo');
+                    if (existingUserInfo) {
+                        existingUserInfo.remove();
+                    }
+                    
+                    // Create new user info element
+                    let userInfo = document.createElement('div');
+                    userInfo.id = 'userInfo';
+                    userInfo.className = 'user-info';
+                    userInfo.style.display = 'flex';
+                    userInfo.style.alignItems = 'center';
+                    userInfo.style.gap = '0.5rem';
+                    userInfo.style.marginRight = '1rem';
+                    userInfo.innerHTML = `
+                        <span style="color: #4ade80; font-weight: 500;">
+                            <i class="fas fa-user"></i> ${currentUser.username}
+                        </span>
+                        <button onclick="logout()" style="background: none; border: 1px solid #ef4444; color: #ef4444; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-size: 12px;" title="Logout">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </button>
+                    `;
+                    
+                    // Insert before the system status
+                    systemStatus.parentNode.insertBefore(userInfo, systemStatus);
+                    console.log('✅ User info added to navigation');
+                } else {
+                    console.error('❌ System status element not found');
+                }
+            }
+        }
+        
+        async function login(username, password) {
+            try {
+                console.log('Attempting login with username:', username);
+                
+                const response = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    credentials: 'include',
+                    body: JSON.stringify({ username, password })
+                });
+                
+                const data = await response.json();
+                console.log('Login response:', response.status, data);
+                
+                if (response.ok && data.success) {
+                    currentUser = data.user;
+                    console.log('✅ Login successful, user:', currentUser);
+                    
+                    // Step 1: Hide the modal
+                    console.log('🔄 Step 1: Hiding auth modal...');
+                    hideAuthModal();
+                    
+                    // Step 2: Update the UI
+                    console.log('🔄 Step 2: Updating user interface...');
+                    updateUserInterface();
+                    
+                    // Step 3: Show welcome toast
+                    console.log('🔄 Step 3: Showing welcome toast...');
+                    showToast(`Welcome, ${currentUser.username}!`, 'success');
+                    
+                    // Step 4: Connect WebSocket
+                    console.log('🔄 Step 4: Connecting WebSocket...');
+                    if (typeof connectWebSocket === 'function') {
+                        connectWebSocket();
+                    }
+                    
+                    console.log('✅ All login steps completed successfully!');
+                    return true;
+                } else {
+                    console.error('Login failed:', data);
+                    throw new Error(data.detail || 'Login failed');
+                }
+            } catch (error) {
+                console.error('Login error:', error);
+                showAuthError(error.message);
+                return false;
+            }
+        }
+        
+        async function logout() {
+            try {
+                await fetch('/api/auth/logout', {
+                    method: 'POST',
+                    credentials: 'include'
+                });
+                
+                currentUser = null;
+                
+                // Remove user info from UI
+                const userInfo = document.getElementById('userInfo');
+                if (userInfo) {
+                    userInfo.remove();
+                }
+                
+                showAuthModal();
+                showToast('Logged out successfully', 'info');
+            } catch (error) {
+                console.error('Logout failed:', error);
+                showToast('Logout failed', 'error');
+            }
+        }
+        
+        function showAuthError(message) {
+            const errorDiv = document.getElementById('authError');
+            const errorText = document.getElementById('authErrorText');
+            if (errorDiv && errorText) {
+                errorText.textContent = message;
+                errorDiv.style.display = 'block';
+                
+                setTimeout(() => {
+                    errorDiv.style.display = 'none';
+                }, 5000);
+            }
+        }
+        
+        // Login form submission
+        function setupLoginForm() {
+            console.log('Setting up login form...');
+            
+            const loginForm = document.getElementById('loginForm');
+            
+            if (loginForm) {
+                loginForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    console.log('🔐 Login form submitted');
+                    
+                    const username = document.getElementById('username').value.trim();
+                    const password = document.getElementById('password').value;
+                    
+                    console.log('Username entered:', username);
+                    console.log('Password length:', password.length);
+                    
+                    if (!username || !password) {
+                        showAuthError('Please enter both username and password');
+                        return;
+                    }
+                    
+                    const loginButton = document.getElementById('loginButton');
+                    
+                    // Disable button during login
+                    loginButton.disabled = true;
+                    loginButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Signing In...';
+                    
+                    try {
+                        const result = await login(username, password);
+                        if (result) {
+                            console.log('✅ Login completed successfully');
+                        } else {
+                            console.log('❌ Login failed');
+                        }
+                    } catch (error) {
+                        console.error('Login error:', error);
+                        showAuthError('Login failed: ' + error.message);
+                    } finally {
+                        // Re-enable button
+                        loginButton.disabled = false;
+                        loginButton.innerHTML = '<i class="fas fa-sign-in-alt"></i> Sign In';
+                    }
+                });
+                
+                console.log('✅ Login form event listener added successfully');
+            } else {
+                console.error('❌ Login form not found!');
+            }
+        }
+        
+        // Check authentication on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('DOM loaded, checking authentication...');
+            
+            // Setup the login form
+            setupLoginForm();
+            
+            // Check if already authenticated first
+            setTimeout(() => {
+                checkAuthStatus();
+            }, 200);
+        });
+        
+        // Also check when page becomes visible (in case user switches tabs)
+        document.addEventListener('visibilitychange', function() {
+            if (!document.hidden) {
+                checkAuthStatus();
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Agent activity pop-up disabled -->
+    <script src="/static/main.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,5224 @@
+{
+  "crew": [
+    {
+      "crew_id": "NWI-P001",
+      "employee_id": "MWP0001",
+      "name": "Pilot 1",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P002",
+      "employee_id": "MWP0002",
+      "name": "Pilot 2",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P003",
+      "employee_id": "MWP0003",
+      "name": "Pilot 3",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P004",
+      "employee_id": "MWP0004",
+      "name": "Pilot 4",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P005",
+      "employee_id": "MWP0005",
+      "name": "Pilot 5",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P006",
+      "employee_id": "MWP0006",
+      "name": "Pilot 6",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P007",
+      "employee_id": "MWP0007",
+      "name": "Pilot 7",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P008",
+      "employee_id": "MWP0008",
+      "name": "Pilot 8",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P009",
+      "employee_id": "MWP0009",
+      "name": "Pilot 9",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P010",
+      "employee_id": "MWP0010",
+      "name": "Pilot 10",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P011",
+      "employee_id": "MWP0011",
+      "name": "Pilot 11",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P012",
+      "employee_id": "MWP0012",
+      "name": "Pilot 12",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P013",
+      "employee_id": "MWP0013",
+      "name": "Pilot 13",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P014",
+      "employee_id": "MWP0014",
+      "name": "Pilot 14",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P015",
+      "employee_id": "MWP0015",
+      "name": "Pilot 15",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P016",
+      "employee_id": "MWP0016",
+      "name": "Pilot 16",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P017",
+      "employee_id": "MWP0017",
+      "name": "Pilot 17",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P018",
+      "employee_id": "MWP0018",
+      "name": "Pilot 18",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P019",
+      "employee_id": "MWP0019",
+      "name": "Pilot 19",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P020",
+      "employee_id": "MWP0020",
+      "name": "Pilot 20",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P021",
+      "employee_id": "MWP0021",
+      "name": "Pilot 21",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P022",
+      "employee_id": "MWP0022",
+      "name": "Pilot 22",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P023",
+      "employee_id": "MWP0023",
+      "name": "Pilot 23",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P024",
+      "employee_id": "MWP0024",
+      "name": "Pilot 24",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P025",
+      "employee_id": "MWP0025",
+      "name": "Pilot 25",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P026",
+      "employee_id": "MWP0026",
+      "name": "Pilot 26",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P027",
+      "employee_id": "MWP0027",
+      "name": "Pilot 27",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P028",
+      "employee_id": "MWP0028",
+      "name": "Pilot 28",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P029",
+      "employee_id": "MWP0029",
+      "name": "Pilot 29",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P030",
+      "employee_id": "MWP0030",
+      "name": "Pilot 30",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P031",
+      "employee_id": "MWP0031",
+      "name": "Pilot 31",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P032",
+      "employee_id": "MWP0032",
+      "name": "Pilot 32",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P033",
+      "employee_id": "MWP0033",
+      "name": "Pilot 33",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P034",
+      "employee_id": "MWP0034",
+      "name": "Pilot 34",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P035",
+      "employee_id": "MWP0035",
+      "name": "Pilot 35",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P036",
+      "employee_id": "MWP0036",
+      "name": "Pilot 36",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P037",
+      "employee_id": "MWP0037",
+      "name": "Pilot 37",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P038",
+      "employee_id": "MWP0038",
+      "name": "Pilot 38",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P039",
+      "employee_id": "MWP0039",
+      "name": "Pilot 39",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P040",
+      "employee_id": "MWP0040",
+      "name": "Pilot 40",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P041",
+      "employee_id": "MWP0041",
+      "name": "Pilot 41",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P042",
+      "employee_id": "MWP0042",
+      "name": "Pilot 42",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P043",
+      "employee_id": "MWP0043",
+      "name": "Pilot 43",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P044",
+      "employee_id": "MWP0044",
+      "name": "Pilot 44",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P045",
+      "employee_id": "MWP0045",
+      "name": "Pilot 45",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P046",
+      "employee_id": "MWP0046",
+      "name": "Pilot 46",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P047",
+      "employee_id": "MWP0047",
+      "name": "Pilot 47",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P048",
+      "employee_id": "MWP0048",
+      "name": "Pilot 48",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P049",
+      "employee_id": "MWP0049",
+      "name": "Pilot 49",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-P050",
+      "employee_id": "MWP0050",
+      "name": "Pilot 50",
+      "role": "Captain",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO001",
+      "employee_id": "MWF0001",
+      "name": "First Officer 1",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO002",
+      "employee_id": "MWF0002",
+      "name": "First Officer 2",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO003",
+      "employee_id": "MWF0003",
+      "name": "First Officer 3",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO004",
+      "employee_id": "MWF0004",
+      "name": "First Officer 4",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO005",
+      "employee_id": "MWF0005",
+      "name": "First Officer 5",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO006",
+      "employee_id": "MWF0006",
+      "name": "First Officer 6",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO007",
+      "employee_id": "MWF0007",
+      "name": "First Officer 7",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO008",
+      "employee_id": "MWF0008",
+      "name": "First Officer 8",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO009",
+      "employee_id": "MWF0009",
+      "name": "First Officer 9",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO010",
+      "employee_id": "MWF0010",
+      "name": "First Officer 10",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO011",
+      "employee_id": "MWF0011",
+      "name": "First Officer 11",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO012",
+      "employee_id": "MWF0012",
+      "name": "First Officer 12",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO013",
+      "employee_id": "MWF0013",
+      "name": "First Officer 13",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO014",
+      "employee_id": "MWF0014",
+      "name": "First Officer 14",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO015",
+      "employee_id": "MWF0015",
+      "name": "First Officer 15",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO016",
+      "employee_id": "MWF0016",
+      "name": "First Officer 16",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO017",
+      "employee_id": "MWF0017",
+      "name": "First Officer 17",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO018",
+      "employee_id": "MWF0018",
+      "name": "First Officer 18",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO019",
+      "employee_id": "MWF0019",
+      "name": "First Officer 19",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO020",
+      "employee_id": "MWF0020",
+      "name": "First Officer 20",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO021",
+      "employee_id": "MWF0021",
+      "name": "First Officer 21",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO022",
+      "employee_id": "MWF0022",
+      "name": "First Officer 22",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO023",
+      "employee_id": "MWF0023",
+      "name": "First Officer 23",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO024",
+      "employee_id": "MWF0024",
+      "name": "First Officer 24",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO025",
+      "employee_id": "MWF0025",
+      "name": "First Officer 25",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO026",
+      "employee_id": "MWF0026",
+      "name": "First Officer 26",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO027",
+      "employee_id": "MWF0027",
+      "name": "First Officer 27",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO028",
+      "employee_id": "MWF0028",
+      "name": "First Officer 28",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO029",
+      "employee_id": "MWF0029",
+      "name": "First Officer 29",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO030",
+      "employee_id": "MWF0030",
+      "name": "First Officer 30",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO031",
+      "employee_id": "MWF0031",
+      "name": "First Officer 31",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO032",
+      "employee_id": "MWF0032",
+      "name": "First Officer 32",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO033",
+      "employee_id": "MWF0033",
+      "name": "First Officer 33",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO034",
+      "employee_id": "MWF0034",
+      "name": "First Officer 34",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO035",
+      "employee_id": "MWF0035",
+      "name": "First Officer 35",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO036",
+      "employee_id": "MWF0036",
+      "name": "First Officer 36",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO037",
+      "employee_id": "MWF0037",
+      "name": "First Officer 37",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO038",
+      "employee_id": "MWF0038",
+      "name": "First Officer 38",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO039",
+      "employee_id": "MWF0039",
+      "name": "First Officer 39",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO040",
+      "employee_id": "MWF0040",
+      "name": "First Officer 40",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO041",
+      "employee_id": "MWF0041",
+      "name": "First Officer 41",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B739"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO042",
+      "employee_id": "MWF0042",
+      "name": "First Officer 42",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO043",
+      "employee_id": "MWF0043",
+      "name": "First Officer 43",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO044",
+      "employee_id": "MWF0044",
+      "name": "First Officer 44",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A321"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO045",
+      "employee_id": "MWF0045",
+      "name": "First Officer 45",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO046",
+      "employee_id": "MWF0046",
+      "name": "First Officer 46",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO047",
+      "employee_id": "MWF0047",
+      "name": "First Officer 47",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "B738"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO048",
+      "employee_id": "MWF0048",
+      "name": "First Officer 48",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO049",
+      "employee_id": "MWF0049",
+      "name": "First Officer 49",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A320"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FO050",
+      "employee_id": "MWF0050",
+      "name": "First Officer 50",
+      "role": "First Officer",
+      "base_airport": "NWI",
+      "qualifications": [
+        "A350"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA001",
+      "employee_id": "MWC0001",
+      "name": "Attendant 1",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA002",
+      "employee_id": "MWC0002",
+      "name": "Attendant 2",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA003",
+      "employee_id": "MWC0003",
+      "name": "Attendant 3",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA004",
+      "employee_id": "MWC0004",
+      "name": "Attendant 4",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA005",
+      "employee_id": "MWC0005",
+      "name": "Attendant 5",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA006",
+      "employee_id": "MWC0006",
+      "name": "Attendant 6",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA007",
+      "employee_id": "MWC0007",
+      "name": "Attendant 7",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA008",
+      "employee_id": "MWC0008",
+      "name": "Attendant 8",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA009",
+      "employee_id": "MWC0009",
+      "name": "Attendant 9",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA010",
+      "employee_id": "MWC0010",
+      "name": "Attendant 10",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA011",
+      "employee_id": "MWC0011",
+      "name": "Attendant 11",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA012",
+      "employee_id": "MWC0012",
+      "name": "Attendant 12",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA013",
+      "employee_id": "MWC0013",
+      "name": "Attendant 13",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA014",
+      "employee_id": "MWC0014",
+      "name": "Attendant 14",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA015",
+      "employee_id": "MWC0015",
+      "name": "Attendant 15",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA016",
+      "employee_id": "MWC0016",
+      "name": "Attendant 16",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA017",
+      "employee_id": "MWC0017",
+      "name": "Attendant 17",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA018",
+      "employee_id": "MWC0018",
+      "name": "Attendant 18",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA019",
+      "employee_id": "MWC0019",
+      "name": "Attendant 19",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA020",
+      "employee_id": "MWC0020",
+      "name": "Attendant 20",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA021",
+      "employee_id": "MWC0021",
+      "name": "Attendant 21",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA022",
+      "employee_id": "MWC0022",
+      "name": "Attendant 22",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA023",
+      "employee_id": "MWC0023",
+      "name": "Attendant 23",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA024",
+      "employee_id": "MWC0024",
+      "name": "Attendant 24",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA025",
+      "employee_id": "MWC0025",
+      "name": "Attendant 25",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA026",
+      "employee_id": "MWC0026",
+      "name": "Attendant 26",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA027",
+      "employee_id": "MWC0027",
+      "name": "Attendant 27",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA028",
+      "employee_id": "MWC0028",
+      "name": "Attendant 28",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA029",
+      "employee_id": "MWC0029",
+      "name": "Attendant 29",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA030",
+      "employee_id": "MWC0030",
+      "name": "Attendant 30",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA031",
+      "employee_id": "MWC0031",
+      "name": "Attendant 31",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA032",
+      "employee_id": "MWC0032",
+      "name": "Attendant 32",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA033",
+      "employee_id": "MWC0033",
+      "name": "Attendant 33",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA034",
+      "employee_id": "MWC0034",
+      "name": "Attendant 34",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA035",
+      "employee_id": "MWC0035",
+      "name": "Attendant 35",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA036",
+      "employee_id": "MWC0036",
+      "name": "Attendant 36",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA037",
+      "employee_id": "MWC0037",
+      "name": "Attendant 37",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA038",
+      "employee_id": "MWC0038",
+      "name": "Attendant 38",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA039",
+      "employee_id": "MWC0039",
+      "name": "Attendant 39",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA040",
+      "employee_id": "MWC0040",
+      "name": "Attendant 40",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA041",
+      "employee_id": "MWC0041",
+      "name": "Attendant 41",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA042",
+      "employee_id": "MWC0042",
+      "name": "Attendant 42",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA043",
+      "employee_id": "MWC0043",
+      "name": "Attendant 43",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA044",
+      "employee_id": "MWC0044",
+      "name": "Attendant 44",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA045",
+      "employee_id": "MWC0045",
+      "name": "Attendant 45",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA046",
+      "employee_id": "MWC0046",
+      "name": "Attendant 46",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA047",
+      "employee_id": "MWC0047",
+      "name": "Attendant 47",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA048",
+      "employee_id": "MWC0048",
+      "name": "Attendant 48",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA049",
+      "employee_id": "MWC0049",
+      "name": "Attendant 49",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA050",
+      "employee_id": "MWC0050",
+      "name": "Attendant 50",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA051",
+      "employee_id": "MWC0051",
+      "name": "Attendant 51",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA052",
+      "employee_id": "MWC0052",
+      "name": "Attendant 52",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA053",
+      "employee_id": "MWC0053",
+      "name": "Attendant 53",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA054",
+      "employee_id": "MWC0054",
+      "name": "Attendant 54",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA055",
+      "employee_id": "MWC0055",
+      "name": "Attendant 55",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA056",
+      "employee_id": "MWC0056",
+      "name": "Attendant 56",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA057",
+      "employee_id": "MWC0057",
+      "name": "Attendant 57",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA058",
+      "employee_id": "MWC0058",
+      "name": "Attendant 58",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA059",
+      "employee_id": "MWC0059",
+      "name": "Attendant 59",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA060",
+      "employee_id": "MWC0060",
+      "name": "Attendant 60",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA061",
+      "employee_id": "MWC0061",
+      "name": "Attendant 61",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA062",
+      "employee_id": "MWC0062",
+      "name": "Attendant 62",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA063",
+      "employee_id": "MWC0063",
+      "name": "Attendant 63",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA064",
+      "employee_id": "MWC0064",
+      "name": "Attendant 64",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA065",
+      "employee_id": "MWC0065",
+      "name": "Attendant 65",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA066",
+      "employee_id": "MWC0066",
+      "name": "Attendant 66",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA067",
+      "employee_id": "MWC0067",
+      "name": "Attendant 67",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA068",
+      "employee_id": "MWC0068",
+      "name": "Attendant 68",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA069",
+      "employee_id": "MWC0069",
+      "name": "Attendant 69",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA070",
+      "employee_id": "MWC0070",
+      "name": "Attendant 70",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA071",
+      "employee_id": "MWC0071",
+      "name": "Attendant 71",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA072",
+      "employee_id": "MWC0072",
+      "name": "Attendant 72",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA073",
+      "employee_id": "MWC0073",
+      "name": "Attendant 73",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA074",
+      "employee_id": "MWC0074",
+      "name": "Attendant 74",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA075",
+      "employee_id": "MWC0075",
+      "name": "Attendant 75",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA076",
+      "employee_id": "MWC0076",
+      "name": "Attendant 76",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA077",
+      "employee_id": "MWC0077",
+      "name": "Attendant 77",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA078",
+      "employee_id": "MWC0078",
+      "name": "Attendant 78",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA079",
+      "employee_id": "MWC0079",
+      "name": "Attendant 79",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA080",
+      "employee_id": "MWC0080",
+      "name": "Attendant 80",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA081",
+      "employee_id": "MWC0081",
+      "name": "Attendant 81",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA082",
+      "employee_id": "MWC0082",
+      "name": "Attendant 82",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA083",
+      "employee_id": "MWC0083",
+      "name": "Attendant 83",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA084",
+      "employee_id": "MWC0084",
+      "name": "Attendant 84",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA085",
+      "employee_id": "MWC0085",
+      "name": "Attendant 85",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA086",
+      "employee_id": "MWC0086",
+      "name": "Attendant 86",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA087",
+      "employee_id": "MWC0087",
+      "name": "Attendant 87",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA088",
+      "employee_id": "MWC0088",
+      "name": "Attendant 88",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA089",
+      "employee_id": "MWC0089",
+      "name": "Attendant 89",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA090",
+      "employee_id": "MWC0090",
+      "name": "Attendant 90",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA091",
+      "employee_id": "MWC0091",
+      "name": "Attendant 91",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA092",
+      "employee_id": "MWC0092",
+      "name": "Attendant 92",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA093",
+      "employee_id": "MWC0093",
+      "name": "Attendant 93",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA094",
+      "employee_id": "MWC0094",
+      "name": "Attendant 94",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA095",
+      "employee_id": "MWC0095",
+      "name": "Attendant 95",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA096",
+      "employee_id": "MWC0096",
+      "name": "Attendant 96",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA097",
+      "employee_id": "MWC0097",
+      "name": "Attendant 97",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA098",
+      "employee_id": "MWC0098",
+      "name": "Attendant 98",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA099",
+      "employee_id": "MWC0099",
+      "name": "Attendant 99",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA100",
+      "employee_id": "MWC0100",
+      "name": "Attendant 100",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA101",
+      "employee_id": "MWC0101",
+      "name": "Attendant 101",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA102",
+      "employee_id": "MWC0102",
+      "name": "Attendant 102",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA103",
+      "employee_id": "MWC0103",
+      "name": "Attendant 103",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA104",
+      "employee_id": "MWC0104",
+      "name": "Attendant 104",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA105",
+      "employee_id": "MWC0105",
+      "name": "Attendant 105",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA106",
+      "employee_id": "MWC0106",
+      "name": "Attendant 106",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA107",
+      "employee_id": "MWC0107",
+      "name": "Attendant 107",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA108",
+      "employee_id": "MWC0108",
+      "name": "Attendant 108",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA109",
+      "employee_id": "MWC0109",
+      "name": "Attendant 109",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA110",
+      "employee_id": "MWC0110",
+      "name": "Attendant 110",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA111",
+      "employee_id": "MWC0111",
+      "name": "Attendant 111",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA112",
+      "employee_id": "MWC0112",
+      "name": "Attendant 112",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA113",
+      "employee_id": "MWC0113",
+      "name": "Attendant 113",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA114",
+      "employee_id": "MWC0114",
+      "name": "Attendant 114",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA115",
+      "employee_id": "MWC0115",
+      "name": "Attendant 115",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA116",
+      "employee_id": "MWC0116",
+      "name": "Attendant 116",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA117",
+      "employee_id": "MWC0117",
+      "name": "Attendant 117",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA118",
+      "employee_id": "MWC0118",
+      "name": "Attendant 118",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA119",
+      "employee_id": "MWC0119",
+      "name": "Attendant 119",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA120",
+      "employee_id": "MWC0120",
+      "name": "Attendant 120",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA121",
+      "employee_id": "MWC0121",
+      "name": "Attendant 121",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA122",
+      "employee_id": "MWC0122",
+      "name": "Attendant 122",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA123",
+      "employee_id": "MWC0123",
+      "name": "Attendant 123",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA124",
+      "employee_id": "MWC0124",
+      "name": "Attendant 124",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA125",
+      "employee_id": "MWC0125",
+      "name": "Attendant 125",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA126",
+      "employee_id": "MWC0126",
+      "name": "Attendant 126",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA127",
+      "employee_id": "MWC0127",
+      "name": "Attendant 127",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA128",
+      "employee_id": "MWC0128",
+      "name": "Attendant 128",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA129",
+      "employee_id": "MWC0129",
+      "name": "Attendant 129",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA130",
+      "employee_id": "MWC0130",
+      "name": "Attendant 130",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA131",
+      "employee_id": "MWC0131",
+      "name": "Attendant 131",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA132",
+      "employee_id": "MWC0132",
+      "name": "Attendant 132",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA133",
+      "employee_id": "MWC0133",
+      "name": "Attendant 133",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA134",
+      "employee_id": "MWC0134",
+      "name": "Attendant 134",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA135",
+      "employee_id": "MWC0135",
+      "name": "Attendant 135",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA136",
+      "employee_id": "MWC0136",
+      "name": "Attendant 136",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA137",
+      "employee_id": "MWC0137",
+      "name": "Attendant 137",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA138",
+      "employee_id": "MWC0138",
+      "name": "Attendant 138",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA139",
+      "employee_id": "MWC0139",
+      "name": "Attendant 139",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA140",
+      "employee_id": "MWC0140",
+      "name": "Attendant 140",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA141",
+      "employee_id": "MWC0141",
+      "name": "Attendant 141",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA142",
+      "employee_id": "MWC0142",
+      "name": "Attendant 142",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA143",
+      "employee_id": "MWC0143",
+      "name": "Attendant 143",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 1,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA144",
+      "employee_id": "MWC0144",
+      "name": "Attendant 144",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA145",
+      "employee_id": "MWC0145",
+      "name": "Attendant 145",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA146",
+      "employee_id": "MWC0146",
+      "name": "Attendant 146",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA147",
+      "employee_id": "MWC0147",
+      "name": "Attendant 147",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA148",
+      "employee_id": "MWC0148",
+      "name": "Attendant 148",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA149",
+      "employee_id": "MWC0149",
+      "name": "Attendant 149",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 2,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-FA150",
+      "employee_id": "MWC0150",
+      "name": "Attendant 150",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 3,
+      "status": "ON_DUTY"
+    },
+    {
+      "crew_id": "NWI-SB001",
+      "employee_id": "MWS0001",
+      "name": "Standby 1",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB002",
+      "employee_id": "MWS0002",
+      "name": "Standby 2",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB003",
+      "employee_id": "MWS0003",
+      "name": "Standby 3",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB004",
+      "employee_id": "MWS0004",
+      "name": "Standby 4",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB005",
+      "employee_id": "MWS0005",
+      "name": "Standby 5",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB006",
+      "employee_id": "MWS0006",
+      "name": "Standby 6",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB007",
+      "employee_id": "MWS0007",
+      "name": "Standby 7",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB008",
+      "employee_id": "MWS0008",
+      "name": "Standby 8",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB009",
+      "employee_id": "MWS0009",
+      "name": "Standby 9",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB010",
+      "employee_id": "MWS0010",
+      "name": "Standby 10",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB011",
+      "employee_id": "MWS0011",
+      "name": "Standby 11",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB012",
+      "employee_id": "MWS0012",
+      "name": "Standby 12",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB013",
+      "employee_id": "MWS0013",
+      "name": "Standby 13",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB014",
+      "employee_id": "MWS0014",
+      "name": "Standby 14",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-SB015",
+      "employee_id": "MWS0015",
+      "name": "Standby 15",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "STANDBY"
+    },
+    {
+      "crew_id": "NWI-UN001",
+      "employee_id": "MWU0001",
+      "name": "Unavailable 1",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN002",
+      "employee_id": "MWU0002",
+      "name": "Unavailable 2",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN003",
+      "employee_id": "MWU0003",
+      "name": "Unavailable 3",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN004",
+      "employee_id": "MWU0004",
+      "name": "Unavailable 4",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN005",
+      "employee_id": "MWU0005",
+      "name": "Unavailable 5",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN006",
+      "employee_id": "MWU0006",
+      "name": "Unavailable 6",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN007",
+      "employee_id": "MWU0007",
+      "name": "Unavailable 7",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN008",
+      "employee_id": "MWU0008",
+      "name": "Unavailable 8",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN009",
+      "employee_id": "MWU0009",
+      "name": "Unavailable 9",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN010",
+      "employee_id": "MWU0010",
+      "name": "Unavailable 10",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN011",
+      "employee_id": "MWU0011",
+      "name": "Unavailable 11",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN012",
+      "employee_id": "MWU0012",
+      "name": "Unavailable 12",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN013",
+      "employee_id": "MWU0013",
+      "name": "Unavailable 13",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN014",
+      "employee_id": "MWU0014",
+      "name": "Unavailable 14",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN015",
+      "employee_id": "MWU0015",
+      "name": "Unavailable 15",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN016",
+      "employee_id": "MWU0016",
+      "name": "Unavailable 16",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN017",
+      "employee_id": "MWU0017",
+      "name": "Unavailable 17",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN018",
+      "employee_id": "MWU0018",
+      "name": "Unavailable 18",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN019",
+      "employee_id": "MWU0019",
+      "name": "Unavailable 19",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-UN020",
+      "employee_id": "MWU0020",
+      "name": "Unavailable 20",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "UNAVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV001",
+      "employee_id": "MWA0001",
+      "name": "Available 1",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV002",
+      "employee_id": "MWA0002",
+      "name": "Available 2",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV003",
+      "employee_id": "MWA0003",
+      "name": "Available 3",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV004",
+      "employee_id": "MWA0004",
+      "name": "Available 4",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV005",
+      "employee_id": "MWA0005",
+      "name": "Available 5",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV006",
+      "employee_id": "MWA0006",
+      "name": "Available 6",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV007",
+      "employee_id": "MWA0007",
+      "name": "Available 7",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV008",
+      "employee_id": "MWA0008",
+      "name": "Available 8",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV009",
+      "employee_id": "MWA0009",
+      "name": "Available 9",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV010",
+      "employee_id": "MWA0010",
+      "name": "Available 10",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV011",
+      "employee_id": "MWA0011",
+      "name": "Available 11",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV012",
+      "employee_id": "MWA0012",
+      "name": "Available 12",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV013",
+      "employee_id": "MWA0013",
+      "name": "Available 13",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV014",
+      "employee_id": "MWA0014",
+      "name": "Available 14",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV015",
+      "employee_id": "MWA0015",
+      "name": "Available 15",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV016",
+      "employee_id": "MWA0016",
+      "name": "Available 16",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV017",
+      "employee_id": "MWA0017",
+      "name": "Available 17",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV018",
+      "employee_id": "MWA0018",
+      "name": "Available 18",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV019",
+      "employee_id": "MWA0019",
+      "name": "Available 19",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV020",
+      "employee_id": "MWA0020",
+      "name": "Available 20",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV021",
+      "employee_id": "MWA0021",
+      "name": "Available 21",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV022",
+      "employee_id": "MWA0022",
+      "name": "Available 22",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV023",
+      "employee_id": "MWA0023",
+      "name": "Available 23",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV024",
+      "employee_id": "MWA0024",
+      "name": "Available 24",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV025",
+      "employee_id": "MWA0025",
+      "name": "Available 25",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV026",
+      "employee_id": "MWA0026",
+      "name": "Available 26",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV027",
+      "employee_id": "MWA0027",
+      "name": "Available 27",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV028",
+      "employee_id": "MWA0028",
+      "name": "Available 28",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV029",
+      "employee_id": "MWA0029",
+      "name": "Available 29",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV030",
+      "employee_id": "MWA0030",
+      "name": "Available 30",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV031",
+      "employee_id": "MWA0031",
+      "name": "Available 31",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV032",
+      "employee_id": "MWA0032",
+      "name": "Available 32",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV033",
+      "employee_id": "MWA0033",
+      "name": "Available 33",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV034",
+      "employee_id": "MWA0034",
+      "name": "Available 34",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV035",
+      "employee_id": "MWA0035",
+      "name": "Available 35",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV036",
+      "employee_id": "MWA0036",
+      "name": "Available 36",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV037",
+      "employee_id": "MWA0037",
+      "name": "Available 37",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV038",
+      "employee_id": "MWA0038",
+      "name": "Available 38",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV039",
+      "employee_id": "MWA0039",
+      "name": "Available 39",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV040",
+      "employee_id": "MWA0040",
+      "name": "Available 40",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV041",
+      "employee_id": "MWA0041",
+      "name": "Available 41",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV042",
+      "employee_id": "MWA0042",
+      "name": "Available 42",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV043",
+      "employee_id": "MWA0043",
+      "name": "Available 43",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV044",
+      "employee_id": "MWA0044",
+      "name": "Available 44",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV045",
+      "employee_id": "MWA0045",
+      "name": "Available 45",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV046",
+      "employee_id": "MWA0046",
+      "name": "Available 46",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV047",
+      "employee_id": "MWA0047",
+      "name": "Available 47",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV048",
+      "employee_id": "MWA0048",
+      "name": "Available 48",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV049",
+      "employee_id": "MWA0049",
+      "name": "Available 49",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV050",
+      "employee_id": "MWA0050",
+      "name": "Available 50",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV051",
+      "employee_id": "MWA0051",
+      "name": "Available 51",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV052",
+      "employee_id": "MWA0052",
+      "name": "Available 52",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV053",
+      "employee_id": "MWA0053",
+      "name": "Available 53",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV054",
+      "employee_id": "MWA0054",
+      "name": "Available 54",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV055",
+      "employee_id": "MWA0055",
+      "name": "Available 55",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV056",
+      "employee_id": "MWA0056",
+      "name": "Available 56",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV057",
+      "employee_id": "MWA0057",
+      "name": "Available 57",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV058",
+      "employee_id": "MWA0058",
+      "name": "Available 58",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV059",
+      "employee_id": "MWA0059",
+      "name": "Available 59",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV060",
+      "employee_id": "MWA0060",
+      "name": "Available 60",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV061",
+      "employee_id": "MWA0061",
+      "name": "Available 61",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV062",
+      "employee_id": "MWA0062",
+      "name": "Available 62",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV063",
+      "employee_id": "MWA0063",
+      "name": "Available 63",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV064",
+      "employee_id": "MWA0064",
+      "name": "Available 64",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV065",
+      "employee_id": "MWA0065",
+      "name": "Available 65",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV066",
+      "employee_id": "MWA0066",
+      "name": "Available 66",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV067",
+      "employee_id": "MWA0067",
+      "name": "Available 67",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV068",
+      "employee_id": "MWA0068",
+      "name": "Available 68",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV069",
+      "employee_id": "MWA0069",
+      "name": "Available 69",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV070",
+      "employee_id": "MWA0070",
+      "name": "Available 70",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV071",
+      "employee_id": "MWA0071",
+      "name": "Available 71",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV072",
+      "employee_id": "MWA0072",
+      "name": "Available 72",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV073",
+      "employee_id": "MWA0073",
+      "name": "Available 73",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV074",
+      "employee_id": "MWA0074",
+      "name": "Available 74",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV075",
+      "employee_id": "MWA0075",
+      "name": "Available 75",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV076",
+      "employee_id": "MWA0076",
+      "name": "Available 76",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV077",
+      "employee_id": "MWA0077",
+      "name": "Available 77",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV078",
+      "employee_id": "MWA0078",
+      "name": "Available 78",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV079",
+      "employee_id": "MWA0079",
+      "name": "Available 79",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV080",
+      "employee_id": "MWA0080",
+      "name": "Available 80",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV081",
+      "employee_id": "MWA0081",
+      "name": "Available 81",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV082",
+      "employee_id": "MWA0082",
+      "name": "Available 82",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV083",
+      "employee_id": "MWA0083",
+      "name": "Available 83",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV084",
+      "employee_id": "MWA0084",
+      "name": "Available 84",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV085",
+      "employee_id": "MWA0085",
+      "name": "Available 85",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV086",
+      "employee_id": "MWA0086",
+      "name": "Available 86",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV087",
+      "employee_id": "MWA0087",
+      "name": "Available 87",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV088",
+      "employee_id": "MWA0088",
+      "name": "Available 88",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV089",
+      "employee_id": "MWA0089",
+      "name": "Available 89",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV090",
+      "employee_id": "MWA0090",
+      "name": "Available 90",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV091",
+      "employee_id": "MWA0091",
+      "name": "Available 91",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV092",
+      "employee_id": "MWA0092",
+      "name": "Available 92",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV093",
+      "employee_id": "MWA0093",
+      "name": "Available 93",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV094",
+      "employee_id": "MWA0094",
+      "name": "Available 94",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV095",
+      "employee_id": "MWA0095",
+      "name": "Available 95",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV096",
+      "employee_id": "MWA0096",
+      "name": "Available 96",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV097",
+      "employee_id": "MWA0097",
+      "name": "Available 97",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV098",
+      "employee_id": "MWA0098",
+      "name": "Available 98",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV099",
+      "employee_id": "MWA0099",
+      "name": "Available 99",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV100",
+      "employee_id": "MWA0100",
+      "name": "Available 100",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV101",
+      "employee_id": "MWA0101",
+      "name": "Available 101",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV102",
+      "employee_id": "MWA0102",
+      "name": "Available 102",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV103",
+      "employee_id": "MWA0103",
+      "name": "Available 103",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV104",
+      "employee_id": "MWA0104",
+      "name": "Available 104",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV105",
+      "employee_id": "MWA0105",
+      "name": "Available 105",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV106",
+      "employee_id": "MWA0106",
+      "name": "Available 106",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV107",
+      "employee_id": "MWA0107",
+      "name": "Available 107",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV108",
+      "employee_id": "MWA0108",
+      "name": "Available 108",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV109",
+      "employee_id": "MWA0109",
+      "name": "Available 109",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV110",
+      "employee_id": "MWA0110",
+      "name": "Available 110",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV111",
+      "employee_id": "MWA0111",
+      "name": "Available 111",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV112",
+      "employee_id": "MWA0112",
+      "name": "Available 112",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV113",
+      "employee_id": "MWA0113",
+      "name": "Available 113",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV114",
+      "employee_id": "MWA0114",
+      "name": "Available 114",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV115",
+      "employee_id": "MWA0115",
+      "name": "Available 115",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV116",
+      "employee_id": "MWA0116",
+      "name": "Available 116",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV117",
+      "employee_id": "MWA0117",
+      "name": "Available 117",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV118",
+      "employee_id": "MWA0118",
+      "name": "Available 118",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV119",
+      "employee_id": "MWA0119",
+      "name": "Available 119",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV120",
+      "employee_id": "MWA0120",
+      "name": "Available 120",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV121",
+      "employee_id": "MWA0121",
+      "name": "Available 121",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV122",
+      "employee_id": "MWA0122",
+      "name": "Available 122",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV123",
+      "employee_id": "MWA0123",
+      "name": "Available 123",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV124",
+      "employee_id": "MWA0124",
+      "name": "Available 124",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV125",
+      "employee_id": "MWA0125",
+      "name": "Available 125",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV126",
+      "employee_id": "MWA0126",
+      "name": "Available 126",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV127",
+      "employee_id": "MWA0127",
+      "name": "Available 127",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV128",
+      "employee_id": "MWA0128",
+      "name": "Available 128",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV129",
+      "employee_id": "MWA0129",
+      "name": "Available 129",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV130",
+      "employee_id": "MWA0130",
+      "name": "Available 130",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV131",
+      "employee_id": "MWA0131",
+      "name": "Available 131",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV132",
+      "employee_id": "MWA0132",
+      "name": "Available 132",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV133",
+      "employee_id": "MWA0133",
+      "name": "Available 133",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV134",
+      "employee_id": "MWA0134",
+      "name": "Available 134",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV135",
+      "employee_id": "MWA0135",
+      "name": "Available 135",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV136",
+      "employee_id": "MWA0136",
+      "name": "Available 136",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV137",
+      "employee_id": "MWA0137",
+      "name": "Available 137",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV138",
+      "employee_id": "MWA0138",
+      "name": "Available 138",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV139",
+      "employee_id": "MWA0139",
+      "name": "Available 139",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV140",
+      "employee_id": "MWA0140",
+      "name": "Available 140",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV141",
+      "employee_id": "MWA0141",
+      "name": "Available 141",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV142",
+      "employee_id": "MWA0142",
+      "name": "Available 142",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV143",
+      "employee_id": "MWA0143",
+      "name": "Available 143",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV144",
+      "employee_id": "MWA0144",
+      "name": "Available 144",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV145",
+      "employee_id": "MWA0145",
+      "name": "Available 145",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV146",
+      "employee_id": "MWA0146",
+      "name": "Available 146",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV147",
+      "employee_id": "MWA0147",
+      "name": "Available 147",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV148",
+      "employee_id": "MWA0148",
+      "name": "Available 148",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV149",
+      "employee_id": "MWA0149",
+      "name": "Available 149",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    },
+    {
+      "crew_id": "NWI-AV150",
+      "employee_id": "MWA0150",
+      "name": "Available 150",
+      "role": "Cabin Crew",
+      "base_airport": "NWI",
+      "qualifications": [
+        "CABIN"
+      ],
+      "hours_worked_today": 0,
+      "status": "AVAILABLE"
+    }
+  ]
+}

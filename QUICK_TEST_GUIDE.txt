@@ -1,0 +1,183 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║           QUICK TEST SCENARIOS - Copy & Paste into UI Form                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SCENARIO 1: WEATHER DISRUPTION ⛈️ (Quick Test - 90 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type: WEATHER_DELAY
+Severity: high
+Description: Severe thunderstorm with 50mph winds and poor visibility affecting departure and arrival operations. Lightning detected within 5 miles of airport.
+Affected Resources: ☑ Flights  ☑ Gates  ☑ Crew
+
+Expected Results:
+✓ Predictor forecasts 15-25 affected flights
+✓ Optimizer generates crew and gate reassignments
+✓ Policy validates FAA weather regulations
+✓ All 7 agents execute successfully
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SCENARIO 2: CREW SHORTAGE 🚑 (Critical - 85 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type: CREW_SHORTAGE
+Severity: critical
+Description: Emergency crew shortage - 5 pilots and 8 flight attendants unavailable due to food poisoning outbreak. Immediate replacement required for 12 scheduled flights in next 4 hours.
+Affected Resources: ☑ Crew  ☑ Flights
+
+Expected Results:
+✓ High urgency processing
+✓ Crew replacement optimization
+✓ Duty time validation
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SCENARIO 3: AIRCRAFT MAINTENANCE 🔧 (Medium - 88 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type: AIRCRAFT_MAINTENANCE
+Severity: medium
+Description: Unscheduled maintenance required on 3 Boeing 737s due to hydraulic system alerts. Aircraft must be immediately grounded. Need to reassign 8 scheduled flights to alternate aircraft.
+Affected Resources: ☑ Aircraft  ☑ Flights  ☑ Gates
+
+Expected Results:
+✓ Aircraft swap optimization
+✓ Maintenance timeline analysis
+✓ Gate reassignment plan
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SCENARIO 4: GATE CONFLICT 🚪 (Low Severity - 80 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type: GATE_CONFLICT
+Severity: low
+Description: Gate congestion at Terminal B - 4 delayed departures occupying gates needed for incoming flights. Ground operations requesting immediate gate reassignments to avoid further delays.
+Affected Resources: ☑ Gates  ☑ Flights
+
+Expected Results:
+✓ Minimal cascading effects
+✓ Fast gate reassignment
+✓ Quick processing
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SCENARIO 5: ATC GROUND STOP 🛑 (Critical - 95 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type: AIR_TRAFFIC_CONTROL
+Severity: critical
+Description: FAA ground stop issued for next 2 hours due to severe weather in airspace. All departures halted. 35 flights affected. Need comprehensive recovery plan for crew duty times, gate assignments, and passenger connections.
+Affected Resources: ☑ Flights  ☑ Crew  ☑ Gates  ☑ Aircraft
+
+Expected Results:
+✓ Complex multi-resource optimization
+✓ Crew duty time validation
+✓ Comprehensive recovery plan
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SCENARIO 6: PERFECT STORM 🌪️ (Most Complex - 100 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type: WEATHER_DELAY
+Severity: critical
+Description: Perfect storm scenario - Severe weather delays combined with crew shortage (3 crews unavailable) and 2 aircraft maintenance issues. 45+ flights affected with cascading delays across next 6 hours. Emergency response required.
+Affected Resources: ☑ Flights  ☑ Crew  ☑ Aircraft  ☑ Gates
+
+Expected Results:
+✓ Most intensive processing
+✓ All agents working extensively
+✓ Complete recovery procedure
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          AUTOMATED TESTING                                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Run Quick Test (First 3 scenarios):
+$ python run_test_scenarios.py
+
+Run Full Test Suite (All 6 scenarios):
+$ python run_test_scenarios.py --all
+
+Run Specific Scenario:
+$ python run_test_scenarios.py --scenario 1
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                            WHAT TO WATCH                                   ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+✓ Real-time agent activity tracker (bottom right corner)
+✓ Workflow visualization showing all 7 agents
+✓ Progress indicators for each agent
+✓ Processing time display
+✓ Success/completion status
+✓ No errors in browser console (F12)
+✓ WebSocket connection stable
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         EXPECTED AGENT ORDER                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+1. 📊 Data Ingestion    (<1s)   - Fetches operational data
+2. 🔄 ETL               (<1s)   - Transforms and validates  
+3. 🧠 Predictor (AI)    (~30s)  - Forecasts impact (Ollama)
+4. 🛡️ Policy            (<1s)   - Validates compliance
+5. ⚙️  Optimizer (MILP)  (~1s)   - Generates optimal plan (OR-Tools)
+6. 🧪 Simulator         (<1s)   - Tests scenarios
+7. 💡 Explainer (AI)    (~30s)  - Creates explanations (Ollama)
+
+Total: ~75-100 seconds depending on scenario complexity
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                           SUCCESS CRITERIA                                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+✅ All 7 agents execute in sequence
+✅ No "mock optimizer" warnings
+✅ AI models process successfully (Predictor + Explainer)
+✅ Workflow completes with "completed" status
+✅ Processing time within expected range
+✅ Database logging successful (no errors)
+✅ Results viewable in Results page
+✅ Human-readable explanation generated
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                              TIPS                                          ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+💡 Start with Scenario 1 for first test
+💡 Wait 2-3 minutes between scenarios
+💡 Keep browser console open (F12) to monitor
+💡 Check terminal logs for detailed agent activity
+💡 Verify database entries after each test
+💡 Try different browsers for compatibility testing
+💡 Test on different screen sizes for responsiveness
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          TROUBLESHOOTING                                   ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+❌ Workflow hangs?
+   → Check if Ollama is running (AI agents need it)
+   → Verify OR-Tools is installed correctly
+
+❌ WebSocket errors?
+   → Refresh the page
+   → Check network connection
+
+❌ Slow processing?
+   → Normal for AI agents (30s each)
+   → Check CPU usage for Ollama
+
+❌ Database errors?
+   → Verify PostgreSQL is running
+   → Check database credentials in system_config.py

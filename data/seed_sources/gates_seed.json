@@ -1,0 +1,21 @@
+{
+  "gates": [
+    { "gate_id": "T1-G1", "airport_code": "NWI", "terminal": "T1", "gate_type": "DOMESTIC", "status": "OCCUPIED", "equipment": ["jetbridge", "ground_power"] },
+    { "gate_id": "T1-G2", "airport_code": "NWI", "terminal": "T1", "gate_type": "INTERNATIONAL", "status": "MAINTENANCE", "equipment": ["jetbridge"] },
+    { "gate_id": "T1-G3", "airport_code": "NWI", "terminal": "T1", "gate_type": "DOMESTIC", "status": "AVAILABLE", "equipment": ["ground_power"] },
+    { "gate_id": "T1-G4", "airport_code": "NWI", "terminal": "T1", "gate_type": "DOMESTIC", "status": "OCCUPIED", "equipment": ["jetbridge"] },
+    { "gate_id": "T1-G5", "airport_code": "NWI", "terminal": "T1", "gate_type": "INTERNATIONAL", "status": "AVAILABLE", "equipment": ["jetbridge", "air_conditioning"] },
+
+    { "gate_id": "T2-G1", "airport_code": "NWI", "terminal": "T2", "gate_type": "INTERNATIONAL", "status": "MAINTENANCE", "equipment": ["jetbridge"] },
+    { "gate_id": "T2-G2", "airport_code": "NWI", "terminal": "T2", "gate_type": "DOMESTIC", "status": "OCCUPIED", "equipment": ["ground_power"] },
+    { "gate_id": "T2-G3", "airport_code": "NWI", "terminal": "T2", "gate_type": "DOMESTIC", "status": "AVAILABLE", "equipment": ["ground_power"] },
+    { "gate_id": "T2-G4", "airport_code": "NWI", "terminal": "T2", "gate_type": "INTERNATIONAL", "status": "MAINTENANCE", "equipment": ["jetbridge"] },
+    { "gate_id": "T2-G5", "airport_code": "NWI", "terminal": "T2", "gate_type": "DOMESTIC", "status": "AVAILABLE", "equipment": ["jetbridge", "ground_power"] },
+
+    { "gate_id": "T3-G1", "airport_code": "NWI", "terminal": "T3", "gate_type": "DOMESTIC", "status": "OCCUPIED", "equipment": ["jetbridge"] },
+    { "gate_id": "T3-G2", "airport_code": "NWI", "terminal": "T3", "gate_type": "DOMESTIC", "status": "AVAILABLE", "equipment": ["ground_power"] },
+    { "gate_id": "T3-G3", "airport_code": "NWI", "terminal": "T3", "gate_type": "INTERNATIONAL", "status": "AVAILABLE", "equipment": ["jetbridge"] },
+    { "gate_id": "T3-G4", "airport_code": "NWI", "terminal": "T3", "gate_type": "DOMESTIC", "status": "OCCUPIED", "equipment": ["ground_power", "air_conditioning"] },
+    { "gate_id": "T3-G5", "airport_code": "NWI", "terminal": "T3", "gate_type": "INTERNATIONAL", "status": "MAINTENANCE", "equipment": ["jetbridge"] }
+  ]
+}

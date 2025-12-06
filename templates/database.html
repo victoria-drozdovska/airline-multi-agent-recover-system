@@ -1,0 +1,708 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container-fluid mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="fas fa-database me-2"></i>Database Schema Explorer</h2>
+        <div class="d-flex gap-2">
+            <select id="schemaSelector" class="form-select form-select-sm" onchange="changeSchema()" style="width: 160px;">
+                <option value="staging" selected>Staging Schema</option>
+                <option value="transform">Transform Schema</option>
+                <option value="production">Production Schema</option>
+            </select>
+            <button class="btn btn-outline-primary btn-sm" onclick="refreshDatabase()">
+                <i class="fas fa-sync-alt me-1"></i>Refresh
+            </button>
+        </div>
+    </div>
+    
+    <!-- Schema Overview -->
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <div class="card glass-card">
+                <div class="card-body text-center">
+                    <i class="fas fa-layer-group fa-2x mb-2 text-primary"></i>
+                    <h5>Schemas</h5>
+                    <h2 id="schemaCount">3</h2>
+                    <small class="text-light">Staging, Transform, Production</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card glass-card">
+                <div class="card-body text-center">
+                    <i class="fas fa-table fa-2x mb-2 text-success"></i>
+                    <h5>Tables</h5>
+                    <h2 id="tableCount">0</h2>
+                    <small class="text-light">Across all schemas</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card glass-card">
+                <div class="card-body text-center">
+                    <i class="fas fa-database fa-2x mb-2 text-info"></i>
+                    <h5>Records</h5>
+                    <h2 id="recordCount">0</h2>
+                    <small class="text-light">Total data entries</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Semantic Overview -->
+    <div class="alert alert-info glass-card mb-4" id="semantic-architecture">
+        <h5><i class="fas fa-brain me-2"></i>Database Semantic Architecture</h5>
+        <p class="mb-2">
+            This multi-agent AI recovery system uses a <strong>three-tier data architecture</strong> to ensure 
+            data quality, traceability, and operational reliability:
+        </p>
+        <div class="row mt-3">
+            <div class="col-md-4">
+                <div class="p-2 border-start border-primary border-3">
+                    <strong><i class="fas fa-inbox me-1"></i>Staging Schema:</strong><br>
+                    <small>Raw data ingestion layer where external disruption data, flight schedules, and operational 
+                    data first enter the system. Minimal validation, preserves original structure.</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-2 border-start border-warning border-3">
+                    <strong><i class="fas fa-exchange-alt me-1"></i>Transform Schema:</strong><br>
+                    <small>ETL processing layer where data is cleaned, standardized, and enriched. Business rules 
+                    applied, data quality checks performed, anomalies flagged.</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-2 border-start border-success border-3">
+                    <strong><i class="fas fa-check-circle me-1"></i>Production Schema:</strong><br>
+                    <small>Optimized analytical layer containing validated, enriched data ready for AI agents. 
+                    Recovery plans, optimization results, and operational decisions stored here.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Database Tables -->
+    <div class="card glass-card">
+        <div class="card-header">
+            <h5 class="mb-0"><i class="fas fa-list me-2"></i>Table Schemas with Agent Semantics</h5>
+        </div>
+        <div class="card-body">
+            <noscript>
+                <div class="alert alert-danger">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    <strong>JavaScript Required:</strong> This page requires JavaScript to be enabled in your browser.
+                </div>
+            </noscript>
+            <div id="dbTables">
+                <div class="text-center text-light py-4">
+                    <i class="fas fa-spinner fa-spin fa-2x mb-2"></i>
+                    <p>Loading database schemas...</p>
+                    <small class="d-block mt-2">If this message persists, check the browser console (F12) for errors.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    console.log('🚀 DATABASE PAGE SCRIPT LOADED');
+    console.log('Document ready state:', document.readyState);
+    
+    async function loadDbInfo(schema = 'production') {
+        const startTime = performance.now();
+        try {
+            console.log('=== DATABASE PAGE LOAD START ===');
+            console.log('Loading database info for schema:', schema);
+            
+            // Check if target element exists
+            const dbTablesElement = document.getElementById('dbTables');
+            if (!dbTablesElement) {
+                console.error('❌ ERROR: dbTables element not found in DOM!');
+                return;
+            }
+            console.log('✅ dbTables element found');
+            
+            const res = await fetch(`/api/database/info?schema=${schema}`);
+            
+            if (!res.ok) {
+                throw new Error(`API returned ${res.status}: ${res.statusText}`);
+            }
+            
+            const data = await res.json();
+            const fetchTime = performance.now() - startTime;
+            console.log(`Received data in ${fetchTime.toFixed(0)}ms:`, data);
+            
+            // Update summary stats with actual counts
+            const tableCount = data.table_count || 0;
+            const recordCount = data.record_count || 0;
+            
+            console.log(`Table count: ${tableCount}, Record count: ${recordCount}`);
+            
+            document.getElementById('tableCount').textContent = tableCount;
+            document.getElementById('recordCount').textContent = recordCount.toLocaleString();
+            
+            // Render tables with rich semantics
+            const tables = data.tables || {};
+            const currentSchema = data.schema || 'production';
+            
+            console.log(`Rendering ${Object.keys(tables).length} tables for ${currentSchema} schema`);
+            
+            // Quick DOM write test
+            console.log('Testing DOM write...');
+            document.getElementById('dbTables').innerHTML = '<div class="alert alert-info">Loading tables...</div>';
+            console.log('✅ DOM write test successful');
+            
+            if (Object.keys(tables).length === 0) {
+                console.warn('⚠️ No tables found');
+                document.getElementById('dbTables').innerHTML = `
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <strong>No tables found.</strong> The database schemas may not be initialized yet.
+                        <hr>
+                        <p class="mb-2">This can happen if:</p>
+                        <ul class="mb-3">
+                            <li>The PostgreSQL databases (airline_staging, airline_transform, airline_production) don't exist</li>
+                            <li>The server just started and tables haven't been created</li>
+                            <li>There was an error during initialization</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="initializeDatabase()">
+                            <i class="fas fa-database me-2"></i>Initialize Database Now
+                        </button>
+                        <button class="btn btn-secondary ms-2" onclick="refreshDatabase()">
+                            <i class="fas fa-sync-alt me-2"></i>Refresh
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+            
+            const renderStart = performance.now();
+            let html = '<div class="accordion" id="dbAccordion">';
+            let tableIndex = 0;
+            
+            for (const [tableName, info] of Object.entries(tables)) {
+                const schemaColor = currentSchema === 'staging' ? 'primary' : 
+                                   currentSchema === 'transform' ? 'warning' : 'success';
+                const completeness = calculateCompleteness(info.sample_rows || [], info.columns || []);
+                const hasRows = (info.row_count || 0) > 0;
+                const qualityPercent = hasRows ? 100 : 0;
+                const freshness = computeFreshness(info.sample_rows || []);
+                const freshnessLabel = freshness ? freshness.label : '—';
+                const freshnessPercent = freshness ? freshness.percent : 0;
+                
+                html += `
+                    <div class="accordion-item border-${schemaColor} mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-light" type="button" 
+                                    data-bs-toggle="collapse" data-bs-target="#table${tableIndex}">
+                                <div class="d-flex align-items-center w-100">
+                                    <i class="fas fa-table me-2 text-${schemaColor}"></i>
+                                    <strong>${tableName}</strong>
+                                    <span class="badge bg-${schemaColor} ms-3">${currentSchema.toUpperCase()}</span>
+                                    <span class="badge bg-secondary ms-2">${info.columns?.length || 0} columns</span>
+                                    <span class="badge bg-info ms-2">${info.row_count || 0} rows</span>
+                                </div>
+                            </button>
+                        </h2>
+                        <div id="table${tableIndex}" class="accordion-collapse collapse">
+                            <div class="accordion-body">
+                                <!-- Semantic Description -->
+                                <div class="alert alert-${schemaColor} alert-sm">
+                                    <h6><i class="fas fa-comment-dots me-2"></i>Table Semantics</h6>
+                                    <p class="mb-0">${info.semantics || generateTableSemantics(tableName, schema)}</p>
+                                </div>
+                                
+                                <!-- Agent Usage -->
+                                <div class="mb-3">
+                                    <h6><i class="fas fa-robot me-2"></i>Agent Usage</h6>
+                                    <p style="color: #000; font-size: 0.9rem;">${generateAgentUsage(tableName)}</p>
+                                </div>
+                                
+                                <!-- Columns -->
+                                <h6><i class="fas fa-columns me-2"></i>Column Schema (${(info.columns || []).length} columns)</h6>
+                                <div class="table-responsive">
+                                    <table class="table table-sm table-hover" style="color: #000;">
+                                        <thead style="background: rgba(139, 92, 246, 0.2);">
+                                            <tr>
+                                                <th style="color: #000;">Column Name</th>
+                                                <th style="color: #000;">Data Type</th>
+                                                <th style="color: #000;">Nullable</th>
+                                                <th style="color: #000;">Semantic Description</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody style="background: rgba(30, 20, 60, 0.3);">
+                                            ${(info.columns || []).map(col => `
+                                                <tr style="border-bottom: 1px solid rgba(139, 92, 246, 0.2);">
+                                                    <td><code style="color: #000; background: rgba(255,255,255,0.8); padding: 2px 6px; border-radius: 4px;">${col.name}</code></td>
+                                                    <td><span class="badge bg-info">${col.type}</span></td>
+                                                    <td><span class="badge ${col.nullable ? 'bg-warning' : 'bg-success'}">${col.nullable ? 'YES' : 'NO'}</span></td>
+                                                    <td style="color: #000; font-size: 0.85rem;">${col.description || generateColumnSemantics(col.name, tableName)}</td>
+                                                </tr>
+                                            `).join('')}
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <!-- Sample Data with Interactive View -->
+                                ${info.sample_rows && info.sample_rows.length > 0 ? `
+                                    <h6 class="mt-4"><i class="fas fa-table me-2"></i>Sample Data Preview (${info.row_count} total rows)</h6>
+                                    
+                                    <!-- Table View -->
+                                    <div class="btn-group mb-2" role="group">
+                                        <button class="btn btn-sm btn-outline-primary active" onclick="showTableView('${tableName}', 'table')">
+                                            <i class="fas fa-table me-1"></i>Table View
+                                        </button>
+                                        <button class="btn btn-sm btn-outline-primary" onclick="showTableView('${tableName}', 'json')">
+                                            <i class="fas fa-code me-1"></i>JSON View
+                                        </button>
+                                    </div>
+                                    
+                                    <div id="data-view-${tableName}-table" class="table-responsive" style="max-height: 400px; overflow: auto;">
+                                        <table class="table table-sm table-bordered" style="color: #000; background: rgba(255, 255, 255, 0.9);">
+                                            <thead style="background: rgba(139, 92, 246, 0.3); position: sticky; top: 0;">
+                                                <tr>
+                                                    ${Object.keys(info.sample_rows[0] || {}).map(key => 
+                                                        `<th style="color: #000; white-space: nowrap;">${key}</th>`
+                                                    ).join('')}
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                ${info.sample_rows.map((row, idx) => `
+                                                    <tr style="border-bottom: 1px solid rgba(139, 92, 246, 0.2);">
+                                                        ${Object.values(row).map(val => {
+                                                            let displayVal = val === null ? '<em class="text-warning">NULL</em>' : 
+                                                                           typeof val === 'object' ? JSON.stringify(val) :
+                                                                           String(val);
+                                                            if (displayVal.length > 50) displayVal = displayVal.substring(0, 50) + '...';
+                                                            return `<td style="color: #000; font-size: 0.85rem;">${displayVal}</td>`;
+                                                        }).join('')}
+                                                    </tr>
+                                                `).join('')}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    
+                                    <div id="data-view-${tableName}-json" style="display: none;">
+                                        <div class="p-3 rounded" style="background: #f8f9fa; border: 1px solid var(--border-neon); max-height: 400px; overflow: auto;">
+                                            <pre style="margin: 0; font-size: 0.85rem; color: #000; font-family: 'JetBrains Mono', monospace;">${JSON.stringify(info.sample_rows, null, 2)}</pre>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Query Builder -->
+                                    <div class="mt-3 p-3 border rounded" style="border-color: var(--border-neon) !important; background: rgba(139, 92, 246, 0.05);">
+                                        <h6><i class="fas fa-search me-2"></i>Quick Query</h6>
+                                        <div class="row g-2">
+                                            <div class="col-md-6">
+                                                <input type="text" class="form-control form-control-sm" 
+                                                       placeholder="Filter column..." 
+                                                       id="filter-${tableName}">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="number" class="form-control form-control-sm" 
+                                                       placeholder="Limit (default 5)" 
+                                                       id="limit-${tableName}" 
+                                                       value="5">
+                                            </div>
+                                            <div class="col-md-2">
+                                                <button class="btn btn-primary btn-sm w-100" onclick="queryTable('${tableName}', '${currentSchema}')">
+                                                    <i class="fas fa-play me-1"></i>Query
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <small class="text-dark mt-1 d-block">
+                                            Example: column_name='value' or column_name>100
+                                        </small>
+                                    </div>
+                                ` : '<p class="text-dark small">No sample data available. Run a scenario to populate data.</p>'}
+                                
+                                <!-- Data Statistics -->
+                                <div class="row mt-3">
+                                    <div class="col-md-3">
+                                        <div class="p-2 border rounded" style="border-color: var(--border-neon) !important;">
+                                            <small style="color: #000;">Total Rows</small>
+                                            <h5 style="color: #8b5cf6; margin: 0;">${info.row_count || 0}</h5>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="p-2 border rounded" style="border-color: var(--border-neon) !important;">
+                                            <small style="color: #000;">Data Quality</small>
+                                            <div class="progress mt-1" style="height: 10px;">
+                                                <div class="progress-bar bg-success" style="width: ${qualityPercent}%"></div>
+                                            </div>
+                                            <small class="text-muted">${qualityPercent}% valid</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="p-2 border rounded" style="border-color: var(--border-neon) !important;">
+                                            <small style="color: #000;">Completeness</small>
+                                            <div class="progress mt-1" style="height: 10px;">
+                                                <div class="progress-bar bg-info" style="width: ${completeness}%"></div>
+                                            </div>
+                                            <small class="text-muted">${completeness}% non-null in sample</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="p-2 border rounded" style="border-color: var(--border-neon) !important;">
+                                            <small style="color: #000;">Freshness</small>
+                                            <div class="progress mt-1" style="height: 10px;">
+                                                <div class="progress-bar bg-warning" style="width: ${freshnessPercent}%"></div>
+                                            </div>
+                                            <small class="text-muted">${freshnessLabel}</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                tableIndex++;
+            }
+            
+            html += '</div>';
+            
+            if (tableCount === 0) {
+                html = `
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <strong>No tables found.</strong> The database schemas may not be initialized yet.
+                        <hr>
+                        <p class="mb-2">This can happen if:</p>
+                        <ul class="mb-3">
+                            <li>The PostgreSQL databases (airline_staging, airline_transform, airline_production) don't exist</li>
+                            <li>The server just started and tables haven't been created</li>
+                            <li>There was an error during initialization</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="initializeDatabase()">
+                            <i class="fas fa-database me-2"></i>Initialize Database Now
+                        </button>
+                        <button class="btn btn-secondary ms-2" onclick="refreshDatabase()">
+                            <i class="fas fa-sync-alt me-2"></i>Refresh
+                        </button>
+                    </div>
+                `;
+            }
+            
+            const renderEndTime = performance.now();
+            console.log(`Starting DOM update...`);
+            document.getElementById('dbTables').innerHTML = html;
+            const completeTime = performance.now();
+            
+            console.log(`✅ RENDERING COMPLETE in ${(completeTime - startTime).toFixed(2)}ms`);
+            console.log(`  - Fetch: ${fetchTime}ms`);
+            console.log(`  - Build HTML: ${(renderEndTime - renderStart).toFixed(2)}ms`);
+            console.log(`  - DOM update: ${(completeTime - renderEndTime).toFixed(2)}ms`);
+            
+        } catch (error) {
+            console.error('Error loading database info:', error);
+            console.error('Error stack:', error.stack);
+            document.getElementById('dbTables').innerHTML = `
+                <div class="alert alert-danger">
+                    <i class="fas fa-times-circle me-2"></i>
+                    <strong>Error loading database information:</strong> ${error.message}
+                    <hr>
+                    <p class="mb-0">Check the browser console (F12) for more details.</p>
+                </div>
+            `;
+        }
+    }
+    
+    function generateTableSemantics(tableName, schema) {
+        const semantics = {
+            'staging': `This staging table receives raw, unprocessed data directly from external sources. 
+                        Data is stored in its original format with minimal validation, allowing full traceability 
+                        and the ability to reprocess if needed.`,
+            'transform': `This transformation table contains cleaned and standardized data that has passed 
+                         through ETL validation pipelines. Business rules have been applied and data quality 
+                         metrics have been calculated.`,
+            'production': `This production table holds analytically-ready, validated data used by AI agents 
+                          for decision-making and optimization. All data quality checks have passed and the 
+                          data is optimized for query performance.`
+        };
+        
+        return semantics[schema] || `Database table storing ${tableName.replace(/_/g, ' ')} information for the multi-agent recovery system.`;
+    }
+    
+    function generateAgentUsage(tableName) {
+        const lowerTable = tableName.toLowerCase();
+        
+        if (lowerTable.includes('flight')) {
+            return '📊 Used by: Data Ingestion Agent (raw collection), ETL Agent (validation), Predictor Agent (delay analysis), Optimizer Agent (scheduling)';
+        } else if (lowerTable.includes('crew')) {
+            return '👥 Used by: Data Ingestion Agent (crew data), Policy Agent (duty time validation), Optimizer Agent (crew assignment)';
+        } else if (lowerTable.includes('recovery') || lowerTable.includes('plan')) {
+            return '🎯 Used by: Optimizer Agent (plan generation), Simulator Agent (testing), Policy Agent (compliance), Explainer Agent (documentation)';
+        } else if (lowerTable.includes('weather') || lowerTable.includes('disruption')) {
+            return '🌦️ Used by: Data Ingestion Agent (event detection), Predictor Agent (impact analysis), Orchestrator Agent (workflow coordination)';
+        } else if (lowerTable.includes('aircraft')) {
+            return '✈️ Used by: Data Ingestion Agent (fleet data), Policy Agent (maintenance validation), Optimizer Agent (aircraft swaps)';
+        } else if (lowerTable.includes('gate')) {
+            return '🚪 Used by: Data Ingestion Agent (gate status), Optimizer Agent (gate reallocation), Policy Agent (capacity checks)';
+        }
+        
+        return '🤖 Used by multiple AI agents for coordinated decision-making and optimization';
+    }
+
+    function calculateCompleteness(sampleRows, columns) {
+        if (!sampleRows.length || !columns.length) return 0;
+        let filled = 0;
+        let total = 0;
+        for (const row of sampleRows) {
+            for (const col of columns) {
+                total += 1;
+                if (row[col.name] !== null && row[col.name] !== undefined && row[col.name] !== '') {
+                    filled += 1;
+                }
+            }
+        }
+        return Math.round((filled / total) * 100);
+    }
+
+    function computeFreshness(sampleRows) {
+        const timeFields = ['ingested_at', 'processed_at', 'transformed_at', 'created_at', 'updated_at', 'ingestedAt'];
+        let latest = null;
+        for (const row of sampleRows) {
+            for (const key of Object.keys(row)) {
+                if (timeFields.includes(key)) {
+                    const ts = row[key] ? new Date(row[key]) : null;
+                    if (ts && (!latest || ts > latest)) {
+                        latest = ts;
+                    }
+                }
+            }
+        }
+        if (!latest) return null;
+        const minutes = (Date.now() - latest.getTime()) / 60000;
+        let label = 'Current';
+        let percent = 100;
+        if (minutes > 1440) {
+            label = 'Stale (>24h)';
+            percent = 30;
+        } else if (minutes > 240) {
+            label = 'Aged (>4h)';
+            percent = 60;
+        } else if (minutes > 60) {
+            label = 'Recent (1–4h)';
+            percent = 80;
+        }
+        return { label, percent };
+    }
+    
+    function generateColumnSemantics(columnName, tableName) {
+        const lowerCol = columnName.toLowerCase();
+        
+        if (lowerCol.includes('id')) return 'Unique identifier for this record, used for joins and referential integrity';
+        if (lowerCol.includes('timestamp') || lowerCol.includes('time') || lowerCol.includes('date')) 
+            return 'Temporal field tracking when this event occurred or was recorded';
+        if (lowerCol.includes('status')) return 'Current state of this entity in the workflow lifecycle';
+        if (lowerCol.includes('type')) return 'Classification or category of this record';
+        if (lowerCol.includes('severity')) return 'Impact level indicator for prioritization and routing';
+        if (lowerCol.includes('cost')) return 'Financial metric used in optimization objectives';
+        if (lowerCol.includes('delay')) return 'Time deviation metric used in prediction and optimization';
+        if (lowerCol.includes('confidence') || lowerCol.includes('score')) 
+            return 'AI-generated confidence or quality metric for this data point';
+        
+        return `Operational data field storing ${columnName.replace(/_/g, ' ')} information`;
+    }
+    
+    function refreshDatabase() {
+        document.getElementById('dbTables').innerHTML = `
+            <div class="text-center text-light py-4">
+                <i class="fas fa-spinner fa-spin fa-2x mb-2"></i>
+                <p>Refreshing database information...</p>
+            </div>
+        `;
+        loadDbInfo();
+    }
+    
+    function changeSchema() {
+        const schema = document.getElementById('schemaSelector').value;
+        document.getElementById('dbTables').innerHTML = `
+            <div class="text-center text-light py-4">
+                <i class="fas fa-spinner fa-spin fa-2x mb-2"></i>
+                <p>Loading ${schema} schema...</p>
+            </div>
+        `;
+        loadDbInfo(schema);
+    }
+    
+    function showTableView(tableName, viewType) {
+        // Hide all views for this table
+        const tableView = document.getElementById(`data-view-${tableName}-table`);
+        const jsonView = document.getElementById(`data-view-${tableName}-json`);
+        
+        if (viewType === 'table') {
+            tableView.style.display = 'block';
+            jsonView.style.display = 'none';
+        } else {
+            tableView.style.display = 'none';
+            jsonView.style.display = 'block';
+        }
+        
+        // Update button states
+        const buttons = event.target.closest('.btn-group').querySelectorAll('.btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+    }
+    
+    async function queryTable(tableName, schema) {
+        const filter = document.getElementById(`filter-${tableName}`).value;
+        const limit = document.getElementById(`limit-${tableName}`).value || 5;
+        
+        try {
+            const queryParams = new URLSearchParams({
+                schema: schema,
+                table: tableName,
+                filter: filter,
+                limit: limit
+            });
+            
+            const response = await fetch(`/api/database/query?${queryParams}`);
+            const result = await response.json();
+            
+            if (response.ok && result.rows) {
+                // Update the table view with new results
+                const tableView = document.getElementById(`data-view-${tableName}-table`);
+                const jsonView = document.getElementById(`data-view-${tableName}-json`);
+                
+                if (result.rows.length === 0) {
+                    tableView.innerHTML = '<p class="text-warning p-3">No rows match your query.</p>';
+                    return;
+                }
+                
+                // Rebuild table
+                const headers = Object.keys(result.rows[0]);
+                let tableHtml = `
+                    <table class="table table-sm table-bordered" style="color: #000; background: rgba(255, 255, 255, 0.9);">
+                        <thead style="background: rgba(139, 92, 246, 0.3); position: sticky; top: 0;">
+                            <tr>
+                                ${headers.map(h => `<th style="color: #000; white-space: nowrap;">${h}</th>`).join('')}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${result.rows.map(row => `
+                                <tr style="border-bottom: 1px solid rgba(139, 92, 246, 0.2);">
+                                    ${headers.map(h => {
+                                        let val = row[h];
+                                        let displayVal = val === null ? '<em class="text-warning">NULL</em>' : 
+                                                       typeof val === 'object' ? JSON.stringify(val) :
+                                                       String(val);
+                                        if (displayVal.length > 50) displayVal = displayVal.substring(0, 50) + '...';
+                                        return `<td style="color: #000; font-size: 0.85rem;">${displayVal}</td>`;
+                                    }).join('')}
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                `;
+                tableView.innerHTML = tableHtml;
+                
+                // Update JSON view
+                jsonView.querySelector('pre').textContent = JSON.stringify(result.rows, null, 2);
+                
+                // Show success message
+                showToast('Query executed successfully', `Retrieved ${result.rows.length} rows`, 'success');
+            } else {
+                throw new Error(result.detail || 'Query failed');
+            }
+        } catch (error) {
+            console.error('Query error:', error);
+            showToast('Query Error', error.message, 'error');
+        }
+    }
+    
+    function showToast(title, message, type) {
+        // Use the same toast style as other pages
+        let container = document.getElementById('toastContainer');
+        if (!container) {
+            container = document.createElement('div');
+            container.id = 'toastContainer';
+            container.style.cssText = 'position: fixed; top: 20px; right: 20px; z-index: 9999;';
+            document.body.appendChild(container);
+        }
+        
+        const toast = document.createElement('div');
+        toast.className = `toast-modern toast-${type}`;
+        toast.innerHTML = `
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}" 
+                   style="font-size: 1.25rem;"></i>
+                <div>
+                    <strong>${title}</strong>
+                    ${message ? `<div style="font-size: 0.9em; margin-top: 0.25rem;">${message}</div>` : ''}
+                </div>
+            </div>
+        `;
+        container.appendChild(toast);
+        
+        setTimeout(() => {
+            toast.style.animation = 'slideIn 0.3s ease reverse';
+            setTimeout(() => toast.remove(), 300);
+        }, 3000);
+    }
+    
+    async function initializeDatabase() {
+        if (!confirm('This will create all database tables and schemas. Continue?')) {
+            return;
+        }
+        
+        document.getElementById('dbTables').innerHTML = `
+            <div class="text-center text-primary py-4">
+                <i class="fas fa-spinner fa-spin fa-2x mb-2"></i>
+                <p>Initializing database schemas and tables...</p>
+                <small>This may take a few moments</small>
+            </div>
+        `;
+        
+        try {
+            const response = await fetch('/api/database/initialize', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            });
+            
+            const result = await response.json();
+            
+            if (response.ok) {
+                document.getElementById('dbTables').innerHTML = `
+                    <div class="alert alert-success">
+                        <i class="fas fa-check-circle me-2"></i>
+                        <strong>Success!</strong> ${result.message}
+                    </div>
+                `;
+                // Reload after 2 seconds
+                setTimeout(() => {
+                    refreshDatabase();
+                }, 2000);
+            } else {
+                throw new Error(result.detail || 'Initialization failed');
+            }
+        } catch (error) {
+            console.error('Initialization error:', error);
+            document.getElementById('dbTables').innerHTML = `
+                <div class="alert alert-danger">
+                    <i class="fas fa-times-circle me-2"></i>
+                    <strong>Initialization Failed:</strong> ${error.message}
+                    <hr>
+                    <p class="mb-2">Please check:</p>
+                    <ul class="mb-0">
+                        <li>PostgreSQL is running</li>
+                        <li>Databases airline_staging, airline_transform, airline_production exist</li>
+                        <li>Database credentials in .env file are correct</li>
+                        <li>Check server logs for detailed error messages</li>
+                    </ul>
+                </div>
+            `;
+        }
+    }
+    
+    // Load on page load
+    loadDbInfo(document.getElementById('schemaSelector')?.value || 'staging');
+
+    // Auto-refresh every 60 seconds
+    setInterval(() => loadDbInfo(document.getElementById('schemaSelector')?.value || 'staging'), 60000);
+</script>
+{% endblock %}

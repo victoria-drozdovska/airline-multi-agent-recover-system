@@ -1,0 +1,44 @@
+{
+  "weather": [
+    {
+      "airport_code": "NWI",
+      "observation_time": "2025-10-05T05:45:00",
+      "conditions": "FOG",
+      "temperature": 58,
+      "wind_speed": 6,
+      "visibility": 1.2,
+      "precipitation": 0.1,
+      "impact_level": "MEDIUM"
+    },
+    {
+      "airport_code": "NWI",
+      "observation_time": "2025-10-05T10:00:00",
+      "conditions": "RAIN",
+      "temperature": 62,
+      "wind_speed": 12,
+      "visibility": 4.5,
+      "precipitation": 0.4,
+      "impact_level": "MEDIUM"
+    },
+    {
+      "airport_code": "NWI",
+      "observation_time": "2025-10-05T14:00:00",
+      "conditions": "WINDY",
+      "temperature": 65,
+      "wind_speed": 22,
+      "visibility": 6.5,
+      "precipitation": 0.0,
+      "impact_level": "HIGH"
+    },
+    {
+      "airport_code": "NWI",
+      "observation_time": "2025-10-05T18:30:00",
+      "conditions": "CLEAR",
+      "temperature": 70,
+      "wind_speed": 8,
+      "visibility": 10.0,
+      "precipitation": 0.0,
+      "impact_level": "LOW"
+    }
+  ]
+}
